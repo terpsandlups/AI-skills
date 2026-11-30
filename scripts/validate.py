@@ -2,9 +2,9 @@ from pathlib import Path
 import re
 
 root = Path(__file__).resolve().parents[1]
-expected = set(range(10))
+expected = set(range(20))
 folders = sorted(p for p in root.iterdir() if p.is_dir() and re.match(r"^\d\d-", p.name))
-assert {int(p.name[:2]) for p in folders} == expected and len(folders) == 10, "Catálogo incompleto"
+assert {int(p.name[:2]) for p in folders} == expected and len(folders) == 20, "Catálogo incompleto"
 for folder in folders:
     s = (folder / "SKILL.md").read_text(encoding="utf-8")
     assert s.startswith("---\n") and s.count("---\n") >= 2

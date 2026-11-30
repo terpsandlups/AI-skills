@@ -2,8 +2,8 @@
 name: 00-skill-master
 description: "Selecione e combine skills para tarefas recorrentes, inclusive quando o usuário não informar o número da skill."
 metadata:
-  version: "1.0.0"
-  status: "proposta-inicial"
+  version: "1.1.0"
+  status: "avaliacao-pendente"
   language: pt-BR
 ---
 
@@ -25,6 +25,17 @@ metadata:
 | App, API, banco, deploy | 06 | 07 se BI, 09 |
 | Dashboard, KPIs, indicadores | 07 | 03, 02 quando varejo, 09 |
 | Prompt, agentes, avaliação de IA | 08 | 06 se implementação, 09 |
+
+| Vídeos, Reels, legendas e motion graphics | 10 | 11, 09 |
+| UI/UX, redesign e frontend premium | 11 | 06, 12, 01 se marca, 09 |
+| Automação web, testes de navegação | 12 | 06, 09 |
+| Bugs, regressões e erros de deploy | 13 | 06, 16, 09 |
+| Projeto complexo, MVP, nova feature | 14 | 06, 09 |
+| Segurança, PR, autenticação e permissões | 15 | 06, 09 |
+| API, SDK, documentação e migração | 16 | 06, 09 |
+| Coleta de dados públicos, scraping autorizado | 17 | 03, 12, 09 |
+| Servidor MCP e ferramentas de agentes | 18 | 06, 15, 16, 09 |
+| Criar, revisar e avaliar skills | 19 | 08, 09 |
 
 ## Fluxo de execução
 1. Identifique insumos disponíveis e lacunas que alterem a entrega; não repita perguntas já respondidas.
